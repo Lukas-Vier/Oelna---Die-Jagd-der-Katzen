@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <link rel="icon" type="image/png" href="oelnaleft.png">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Oelna - Die Jagd der Katzen</title>
+        <link rel="stylesheet" href="pacman.css">
+        <script src="pacman.js"></script>
+    </head>
+<body>
+
+<div class="arcade-bg"></div>
+<!-- LOADING SCREEN -->
+<div id="loading-screen" class="credits-active">
+
+    <!-- CREDITS -->
+    <div id="loading-credits">
+        <div class="credits-title">OELNA - Die Jagd der Katzen</div>
+        <div class="credits-text">
+            Designed & Programmed by<br>
+            <strong>Lukas Viernickel</strong>
+        </div>
+        <div class="credits-small">
+            © 2026 All rights reserved
+        </div>
+    </div>
+
+    <!-- LOADING BAR -->
+    <div id="loading-loading" class="hidden">
+        <div id="loading-title">LOADING...</div>
+
+        <div id="loading-bar-container">
+            <div id="loading-bar"></div>
+        </div>
+    </div>
+
+</div>
+
+<!-- GAME -->
+<div class="game-wrapper" style="display:none;">
+    <div class="hud">
+    <div class="lives" id="lives"></div>
+    <div class="score" id="score">Score: 0</div>
+</div>
+    <div class="game-layer">
+        <canvas id="board"></canvas>
+
+        <div id="start-overlay">
+            PRESS ANY KEY
+        </div>
+    </div>
+
+    <div id="highscore-panel">
+        <div class="hs-title">HIGHSCORES</div>
+        <ol id="highscore-list"></ol>
+    </div>
+</div>
+
+</body>
+
+</html>
